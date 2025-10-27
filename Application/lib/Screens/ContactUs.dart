@@ -71,7 +71,7 @@ class ContactUsPage extends StatelessWidget {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                     children: [
-                      ContactInfo(icon: Icons.email, label: 'fusion@gmail.com'),
+                      ContactInfo(icon: Icons.email, label: 'matthewguoddev1104@gmail.com'),
                       ContactInfo(icon: Icons.phone, label: '0578899110'),
                     ],
                   ),
